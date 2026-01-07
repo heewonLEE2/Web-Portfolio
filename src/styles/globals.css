@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  /* Custom Colors */
+  --color-cyber-blue: #00d9ff;
+  --color-neon-purple: #9d4edd;
+  --color-electric-green: #06ffa5;
+
+  --color-deep-dark: #0a0e27;
+  --color-dark-navy: #151a33;
+  --color-midnight-blue: #1e2447;
+
+  --color-pure-white: #ffffff;
+  --color-light-gray: #b8c5d6;
+  --color-muted-gray: #6b7a99;
+
+  /* Font Families */
+  --font-family-sans: 'Inter', system-ui, sans-serif;
+  --font-family-display: 'Space Grotesk', 'Inter', sans-serif;
+  --font-family-mono: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+* {
+  border-color: theme(colors.gray.200);
+}
+
+body {
+  background-color: var(--color-deep-dark);
+  color: var(--color-pure-white);
+  font-family: var(--font-family-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom Utilities */
+.text-gradient {
+  background: linear-gradient(to right, var(--color-cyber-blue), var(--color-neon-purple), var(--color-electric-green));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.glass-effect {
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
